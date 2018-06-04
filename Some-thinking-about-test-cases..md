@@ -1,0 +1,1 @@
+Need to set up a framework that can test a card AS(XXX)
